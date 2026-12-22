@@ -2,7 +2,10 @@ module github.com/hatus/cli-kit
 
 go 1.26.0
 
-require github.com/gdamore/tcell/v3 v3.6.0
+require (
+	github.com/gdamore/tcell/v3 v3.6.0
+	go.yaml.in/yaml/v3 v3.0.6
+)
 
 require (
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
