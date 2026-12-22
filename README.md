@@ -13,6 +13,7 @@ Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 | [`input`](input) | eventos do tcell traduzidos em teclas, foco e fim da tela |
 | [`runloop`](runloop) | laço de eventos de uma tela numa só goroutine |
 | [`screentest`](screentest) | terminal simulado para testes |
+| [`tui`](tui) | moldura, caixas de diálogo, menu, configurações e rodapé de atalhos |
 | [`xdg`](xdg) | diretórios de configuração e de dados segundo o XDG |
 
 ## Uso
