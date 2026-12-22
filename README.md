@@ -9,6 +9,7 @@ Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 
 | Pacote | O que faz |
 |---|---|
+| [`canvas`](canvas) | escrita de células no tcell, com a regra dos glifos largos |
 | [`screentest`](screentest) | terminal simulado para testes |
 | [`xdg`](xdg) | diretórios de configuração e de dados segundo o XDG |
 
