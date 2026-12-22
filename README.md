@@ -9,6 +9,7 @@ Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 
 | Pacote | O que faz |
 |---|---|
+| [`screentest`](screentest) | terminal simulado para testes |
 | [`xdg`](xdg) | diretórios de configuração e de dados segundo o XDG |
 
 ## Uso
