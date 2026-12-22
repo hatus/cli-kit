@@ -1,0 +1,5 @@
+# handoff local entre sessões de agentes
+/.agent-handoff.md
+# saída de testes
+*.test
+*.out

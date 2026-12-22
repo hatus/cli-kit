@@ -1,0 +1,33 @@
+# Cobra parte das convenções de código do AGENTS.md.
+version: "2"
+
+linters:
+  default: standard
+  enable:
+    - funlen
+    - gocognit
+    - goconst
+    - varnamelen
+  settings:
+    funlen:
+      lines: 50
+      statements: 40
+    gocognit:
+      min-complexity: 20
+    goconst:
+      min-occurrences: 3
+    varnamelen:
+      check-receiver: false
+      check-return: true
+      ignore-names: [ok, err, ctx, i, j, x, y, t, tb]
+      ignore-decls:
+        - w io.Writer
+        - r io.Reader
+  exclusions:
+    rules:
+      - path: _test\.go
+        linters: [funlen, gocognit, goconst, varnamelen]
+
+formatters:
+  enable:
+    - gofmt

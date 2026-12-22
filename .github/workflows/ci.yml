@@ -1,0 +1,43 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    # O PR de release do release-please só mexe nestes dois arquivos: o código já
+    # passou pelo CI no push da main, e assim o PR não fica esperando aprovação.
+    paths-ignore:
+      - CHANGELOG.md
+      - .release-please-manifest.json
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+      - run: go mod tidy -diff
+      - run: go vet ./...
+      - uses: golangci/golangci-lint-action@v9
+        with:
+          version: v2.15.0
+      - run: go test -race ./...
+      - run: go build ./...
+
+  vuln:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Go estável: a versão mínima do go.mod acusaria falhas da stdlib já corrigidas.
+      - uses: golang/govulncheck-action@v1
+        with:
+          go-version-input: stable

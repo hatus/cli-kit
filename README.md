@@ -1,0 +1,35 @@
+# cli-kit
+
+Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
+
+> Versão 0.x: a API pública ainda pode mudar. Toda quebra sobe a versão minor e
+> traz uma nota de migração no changelog.
+
+## Pacotes
+
+| Pacote | O que faz |
+|---|---|
+| [`xdg`](xdg) | diretórios de configuração e de dados segundo o XDG |
+
+## Uso
+
+Requer Go 1.26 ou mais novo.
+
+```bash
+go get github.com/hatus/cli-kit@latest
+```
+
+```go
+import "github.com/hatus/cli-kit/xdg"
+
+config := xdg.ConfigDir("meu-app") // ~/.config/meu-app
+data := xdg.DataDir("meu-app")     // ~/.local/share/meu-app
+```
+
+## Contribuir
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licença
+
+[MIT](LICENSE).
