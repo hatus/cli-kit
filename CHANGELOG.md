@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/hatus/cli-kit/compare/v0.3.0...v0.4.0) (2026-12-22)
+
+
+### Funcionalidades
+
+* adiciona os pacotes config e sound ([#6](https://github.com/hatus/cli-kit/issues/6)) ([86e79d2](https://github.com/hatus/cli-kit/commit/86e79d2e5c33c738a2af20d904280e273b0001b1))
+
 ## [0.3.0](https://github.com/hatus/cli-kit/compare/v0.2.0...v0.3.0) (2026-12-22)
 
 
