@@ -9,6 +9,10 @@ Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 
 | Pacote | O que faz |
 |---|---|
+| [`canvas`](canvas) | escrita de células no tcell, com a regra dos glifos largos |
+| [`input`](input) | eventos do tcell traduzidos em teclas, foco e fim da tela |
+| [`runloop`](runloop) | laço de eventos de uma tela numa só goroutine |
+| [`screentest`](screentest) | terminal simulado para testes |
 | [`xdg`](xdg) | diretórios de configuração e de dados segundo o XDG |
 
 ## Uso
