@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/hatus/cli-kit/compare/v0.2.0...v0.3.0) (2026-12-22)
+
+
+### Funcionalidades
+
+* adiciona o pacote tui ([#4](https://github.com/hatus/cli-kit/issues/4)) ([c1cfd0c](https://github.com/hatus/cli-kit/commit/c1cfd0c447da875bd98e32aa81ec18b813a28560))
+
 ## [0.2.0](https://github.com/hatus/cli-kit/compare/v0.1.0...v0.2.0) (2026-12-22)
 
 
