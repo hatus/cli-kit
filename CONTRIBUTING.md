@@ -2,8 +2,8 @@
 
 ## O que ainda entra
 
-O cli-kit está descontinuado: só entram correções de segurança. Não relate a
-falha em issue nem em PR público antes de combinar; veja
+O cli-kit está descontinuado e será removido: até lá, só entram correções de
+segurança. Não relate a falha em issue nem em PR público antes de combinar; veja
 [SECURITY.md](SECURITY.md). Funcionalidade nova vai para o
 [`go-libs`](https://github.com/hatus/go-libs).
 

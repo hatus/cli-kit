@@ -6,8 +6,9 @@ Guidance for coding agents working in this repository.
 
 `github.com/hatus/cli-kit`: reusable Go packages for terminal applications on
 macOS and Linux. A single module, no binaries. **Deprecated** in favor of
-`github.com/hatus/go-libs`: accept security fixes only. Published paths and
-versions must keep working for external consumers.
+`github.com/hatus/go-libs`, and scheduled for removal: accept security fixes
+only. Do not move or rewrite published tags. Removing the repository is the
+maintainer's decision.
 
 Documentation, code comments, commits and user-facing text are in Portuguese
 (Brazilian); identifiers are English. Commit only when the user asks.
