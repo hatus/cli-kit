@@ -1,10 +1,11 @@
 # Contribuindo
 
-## Antes de propor um pacote
+## O que ainda entra
 
-Um código entra no `cli-kit` quando dois aplicativos precisam dele e ele não
-carrega regra de produto. Abra uma issue antes de acrescentar um pacote ou
-quebrar uma API.
+O cli-kit está descontinuado: só entram correções de segurança. Não relate a
+falha em issue nem em PR público antes de combinar; veja
+[SECURITY.md](SECURITY.md). Funcionalidade nova vai para o
+[`go-libs`](https://github.com/hatus/go-libs).
 
 ## Validação
 
@@ -20,9 +21,7 @@ go build ./...
 
 Conventional Commits em português. A versão é calculada a partir deles:
 
-- `feat:` acrescenta pacote ou funcionalidade (sobe a minor);
-- `fix:` corrige (sobe a patch);
-- `feat!:` ou `BREAKING CHANGE:` quebra a API (em 0.x, sobe a minor).
+- `fix:` corrige (sobe a patch).
 
 O título do PR também segue o padrão. `refactor:` não gera release.
 

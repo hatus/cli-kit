@@ -1,3 +1,4 @@
+// Deprecated: o cli-kit só recebe correções de segurança; use os módulos sound, config e tui de github.com/hatus/go-libs.
 module github.com/hatus/cli-kit
 
 go 1.26.0

@@ -13,7 +13,9 @@ impacto que você observou. Não envie senhas, tokens nem dados pessoais.
 
 ## Versões com suporte
 
-Só a versão mais recente recebe correções de segurança.
+O cli-kit está descontinuado em favor do
+[`go-libs`](https://github.com/hatus/go-libs). Só a versão mais recente do
+cli-kit recebe correções de segurança.
 
 ## O que esperar
 
