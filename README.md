@@ -1,10 +1,11 @@
 # cli-kit
 
 > [!IMPORTANT]
-> **O cli-kit está descontinuado.** O desenvolvimento segue no
-> [`go-libs`](https://github.com/hatus/go-libs), e aqui só entram correções de
-> segurança. O caminho `github.com/hatus/cli-kit` e as versões já publicadas
-> continuam disponíveis, e quem os usa não precisa mudar nada de imediato.
+> **O cli-kit está descontinuado e este repositório será removido.** O
+> desenvolvimento segue no [`go-libs`](https://github.com/hatus/go-libs). Migre
+> para ele: depois da remoção, `github.com/hatus/cli-kit` e as versões
+> publicadas podem deixar de estar disponíveis. O proxy de módulos do Go pode
+> continuar a servi-las, sem garantia.
 
 Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 
