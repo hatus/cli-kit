@@ -1,5 +1,11 @@
 # cli-kit
 
+> [!IMPORTANT]
+> **O cli-kit está descontinuado.** O desenvolvimento segue no
+> [`go-libs`](https://github.com/hatus/go-libs), e aqui só entram correções de
+> segurança. O caminho `github.com/hatus/cli-kit` e as versões já publicadas
+> continuam disponíveis, e quem os usa não precisa mudar nada de imediato.
+
 Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 
 > Versão 0.x: a API pública ainda pode mudar. Toda quebra sobe a versão minor e
@@ -17,6 +23,30 @@ Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 | [`sound`](sound) | toca `.wav` com o player do sistema, com o sino como reserva |
 | [`tui`](tui) | moldura, caixas de diálogo, menu, configurações e rodapé de atalhos |
 | [`xdg`](xdg) | diretórios de configuração e de dados segundo o XDG |
+
+## Migração para o go-libs
+
+Os oito pacotes viraram três módulos independentes:
+[`sound`](https://github.com/hatus/go-libs/tree/main/sound),
+[`config`](https://github.com/hatus/go-libs/tree/main/config) e
+[`tui`](https://github.com/hatus/go-libs/tree/main/tui).
+
+| `cli-kit` (v0.4.0) | `github.com/hatus/go-libs/…` | O que muda para quem usa |
+|---|---|---|
+| `sound` | `sound` | `Beep` e `Warn` podem ser `nil`; volume fora da faixa é ajustado, menos `SystemVolume` |
+| `config` | `config` | nome com separador ou `..` é recusado; o aviso cita o valor que vale |
+| `xdg` | `config/xdg` | `ConfigDir` e `DataDir` também devolvem erro; base relativa é ignorada |
+| `canvas` | `tui/canvas` | nada |
+| `input` | `tui/input` | nada |
+| `runloop` | `tui/runloop` | encerra com o canal fechado, mesmo sem tradução de EOF |
+| `tui` | `tui` | `tui.Dim` vira `tui.Dim()`, e o mesmo com `Border`, `Title` e `Selected`; saem os seis símbolos de menu (`Menu`, `DrawMenu`, `MenuKey`, `Choice`, `Chosen` e `Cancelled`) |
+| `screentest` | `tui/screentest` | ganha `Env`, `Take` e `Assert` |
+
+Não há camada de compatibilidade entre os dois caminhos. Se você precisa de uma,
+abra uma issue.
+
+Para relatar uma falha de segurança no `go-libs`, siga a
+[política de segurança dele](https://github.com/hatus/go-libs/blob/main/SECURITY.md).
 
 ## Uso
 
