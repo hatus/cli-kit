@@ -1,23 +1,9 @@
 # Política de segurança
 
-## Como relatar uma falha
+O cli-kit está descontinuado e arquivado. **Nenhuma versão recebe correções de
+segurança**, e este repositório não aceita relatos.
 
-Não abra issue pública com os detalhes. Use o relato privado do GitHub, na aba
-**Security** deste repositório, em **Report a vulnerability**.
-
-Se o botão não aparecer, abra uma issue só pedindo um canal privado, sem descrever
-a falha.
-
-Inclua a versão afetada, o sistema operacional, os passos para reproduzir e o
-impacto que você observou. Não envie senhas, tokens nem dados pessoais.
-
-## Versões com suporte
-
-O cli-kit está descontinuado em favor do
-[`go-libs`](https://github.com/hatus/go-libs). Até a remoção deste
-repositório, só a versão mais recente do cli-kit recebe correções de segurança.
-
-## O que esperar
-
-O projeto é mantido por uma pessoa, sem prazo de resposta prometido. A correção
-sai numa versão nova, com o aviso publicado depois dela.
+Migre para o [`go-libs`](https://github.com/hatus/go-libs). Se a falha também
+existir lá, relate pela
+[política de segurança dele](https://github.com/hatus/go-libs/blob/main/SECURITY.md),
+sem publicar os detalhes.
