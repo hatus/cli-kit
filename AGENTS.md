@@ -6,16 +6,16 @@ Guidance for coding agents working in this repository.
 
 `github.com/hatus/cli-kit`: reusable Go packages for terminal applications on
 macOS and Linux. A single module, no binaries. **Deprecated** in favor of
-`github.com/hatus/go-libs`, and scheduled for removal: accept security fixes
-only. Do not move or rewrite published tags. Removing the repository is the
-maintainer's decision.
+`github.com/hatus/go-libs` and **archived**: the repository is read-only and takes
+no changes, security fixes included. Do not move or rewrite published tags.
+Unarchiving is the maintainer's decision.
 
 Documentation, code comments, commits and user-facing text are in Portuguese
 (Brazilian); identifiers are English. Commit only when the user asks.
 
 ## Hard rules
 
-- No new packages or features. Security fixes only.
+- No new packages, features or fixes.
 - The kit never imports an application and never reads an application's own
   environment variables; differences come in as parameters.
 - No global state, no `init()` side effects. Do not start goroutines that a
@@ -44,8 +44,6 @@ go build ./...
 
 ## Release
 
-release-please runs on every push to `main`; merging its release PR creates the
-tag. A security fix is `fix:`, including the squash title. Never tag by hand nor
-edit `CHANGELOG.md` or `.release-please-manifest.json`. Keep the
-`// Deprecated:` notice in `go.mod`. A bad version gets a `retract` in `go.mod`
-and a fix release.
+There are no further releases. The `ci` and `release` workflows are disabled. Their
+actions are referenced by mutable tags: if the repository is ever unarchived, pin
+them by commit SHA before enabling any workflow.

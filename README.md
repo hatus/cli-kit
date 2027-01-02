@@ -1,16 +1,14 @@
 # cli-kit
 
 > [!IMPORTANT]
-> **O cli-kit está descontinuado e este repositório será removido.** O
-> desenvolvimento segue no [`go-libs`](https://github.com/hatus/go-libs). Migre
-> para ele: depois da remoção, `github.com/hatus/cli-kit` e as versões
-> publicadas podem deixar de estar disponíveis. O proxy de módulos do Go pode
-> continuar a servi-las, sem garantia.
+> **O cli-kit está descontinuado e arquivado.** O repositório é só para leitura: não
+> recebe correções, nem de segurança, e não aceita issues nem pull requests. O
+> desenvolvimento segue no [`go-libs`](https://github.com/hatus/go-libs). O código,
+> as tags e as releases continuam disponíveis.
 
 Pacotes Go reutilizáveis para aplicativos de terminal no macOS e no Linux.
 
-> Versão 0.x: a API pública ainda pode mudar. Toda quebra sobe a versão minor e
-> traz uma nota de migração no changelog.
+> A última versão é a `v0.5.0`. Não haverá outras.
 
 ## Pacotes
 
@@ -43,8 +41,7 @@ Os oito pacotes viraram três módulos independentes:
 | `tui` | `tui` | `tui.Dim` vira `tui.Dim()`, e o mesmo com `Border`, `Title` e `Selected`; saem os seis símbolos de menu (`Menu`, `DrawMenu`, `MenuKey`, `Choice`, `Chosen` e `Cancelled`) |
 | `screentest` | `tui/screentest` | ganha `Env`, `Take` e `Assert` |
 
-Não há camada de compatibilidade entre os dois caminhos. Se você precisa de uma,
-abra uma issue.
+Não há camada de compatibilidade entre os dois caminhos.
 
 Para relatar uma falha de segurança no `go-libs`, siga a
 [política de segurança dele](https://github.com/hatus/go-libs/blob/main/SECURITY.md).
@@ -63,10 +60,6 @@ import "github.com/hatus/cli-kit/xdg"
 config := xdg.ConfigDir("meu-app") // ~/.config/meu-app
 data := xdg.DataDir("meu-app")     // ~/.local/share/meu-app
 ```
-
-## Contribuir
-
-Veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licença
 
